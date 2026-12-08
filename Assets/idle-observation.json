@@ -1,0 +1,7 @@
+{
+  "duration_seconds": 15.0,
+  "cpu_time_delta_seconds": 0.0,
+  "average_one_core_percent": 0.0,
+  "rss_mib": 98.5,
+  "note": "Short resting-process observation; not battery drain or long-term Energy Impact measurement."
+}
